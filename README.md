@@ -1,61 +1,69 @@
-# 🎯 Vibe Agent 01: TrendScout
+# 🧠 Vibe Agent 01: TrendScout
 
-*TrendScout* is a micro-agent that scrapes live YouTube search results and uses GPT to analyze video titles for packaging effectiveness. It breaks down hook type, emotional appeal, formatting choices, and keyword strength — helping creators and content teams optimize titles and brainstorm smarter.
+*TrendScout* is a lightweight AI-powered assistant that analyzes YouTube video titles to uncover packaging patterns, emotional hooks, and formatting styles used in top-performing content.
 
-⸻
-
-## 🚀 What It Does
-- 🔍 Searches YouTube titles via SERP API
-- 🧠 Analyzes titles using GPT-4
-- 📝 Extracts:
-  - Hook type or emotional appeal
-  - Use of urgency, curiosity, or numbers
-  - Formatting elements (caps, symbols, parentheses, etc.)
-- 📧 Emails a CSV summary to the user
+This tool was designed to test whether simple, repeatable workflows could help creators generate title insights without manually reviewing dozens of videos. It forms the first proof-of-concept (POC) for a larger visual analysis tool, **ThumbScout**, which will later include GPT-4 Vision.
 
 ⸻
 
-## 🧪 Project Snapshot
-- **Version:** v1a (text-only mode)
-- **Build Time:** ~2 hours
-- **Tools:**
-  - GPT-4 (Turbo or 4)
-  - SERP API
-  - n8n (automation platform)
-  - Native Email node
-  - CSV export node
-- **Bootcamp Use:** Week 2 AI Agent assignment for rapid prototyping
+## 🚀 Core Features (MVP)
+
+- 🔍 Scrapes titles using SERP API (Google → YouTube engine)
+- 🧠 Analyzes titles for emotional appeal, formatting, and clarity
+- 📬 Compiles results into a CSV + emails the report to the user
+- ✅ Fully automated workflow via **n8n**, including error handling
 
 ⸻
 
-## 📁 Example Output
-Sample fields included in CSV:
-- Title (text only)
-- Hook Type
-- Emotional Framing
-- Formatting Style
+## 🧪 Evaluation Summary
 
-Each title receives GPT commentary on how it attracts viewers and what stylistic patterns are used.
+- Project Name: **TrendScout**
+- Creator: Ros Talbot
+- Date: July 31, 2025
+- Version: MVP v0.1
+- Build Time: ~2 hours
 
-⸻
+**TrendScout** successfully ran a complete agent-style pipeline:
+- Live search → LLM analysis → CSV conversion → automated email delivery
 
-## 🛠 Limitations
-- No source attribution (original URLs or full video metadata)
-- Output is unstructured GPT response (pending parsing upgrades)
-- Manual trigger; no full automation or vision analysis yet
+It’s designed for:
+- YouTube creators
+- Content strategists
+- Thumbnail/title testers
 
-⸻
+🟢 *Low-lift, high-utility, and ready for iterative upgrades.*
 
-## 🔮 Next Steps
-- Parse GPT output into structured fields
-- Add original video metadata (channel, link, publish date)
-- Schedule automatic runs (e.g. every 3 weeks)
-- Integrate feedback loop from A/B testing tools
-- Migrate to full *ThumbScout* agent with Vision model
+[View full evaluation notes ▶](https://github.com/RosTalbot/trendscout/blob/main/EVAL.md) *(linked if broken out later)*
 
 ⸻
 
-## 🧱 Built By
-Ros Talbot – [@RosTalbot](https://github.com/RosTalbot)  
-This is part of the **Vibe Agents** series: lightweight, practical AI tools with real-world utility and strategic UX design.
+## 🛠 Tech Stack
+- **Automation**: n8n
+- **LLM**: GPT-3.5 and GPT-4 (via OpenAI node)
+- **Data Source**: SERP API (YouTube via Google)
+- **Delivery**: Native email node (SMTP)
+- **Output**: CSV + Markdown
 
+⸻
+
+## 📈 Future Directions
+
+- Add structured parsing (Markdown, JSON)
+- Include original video links, publish dates, and views
+- Batch analyze multiple queries at once
+- Add scheduled triggers (e.g. weekly trend pull)
+- Expand into GPT Vision for full **ThumbScout** build
+
+⸻
+
+## 🔗 Related Projects
+- **ThumbScout** → [FUTURE PROJECT LINK]
+  > TrendScout served as the prototype for title analysis inside this larger vision-based agent.
+
+- **Vibe Agent Series** → [Parent Page Coming Soon]
+  > TrendScout is part of a micro-agent portfolio exploring creative, lightweight AI tools built without traditional dev teams.
+
+⸻
+
+## 💬 Questions or Ideas?
+DM [@RosTalbot](https://github.com/RosTalbot) or fork this agent and make it your own!
